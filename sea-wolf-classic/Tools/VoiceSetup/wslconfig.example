@@ -1,0 +1,7 @@
+# Merge these keys into the same sections in %USERPROFILE%\.wslconfig.
+# Keep any existing memory, CPU, DNS, or other unrelated settings.
+[wsl2]
+networkingMode=mirrored
+
+[experimental]
+hostAddressLoopback=true

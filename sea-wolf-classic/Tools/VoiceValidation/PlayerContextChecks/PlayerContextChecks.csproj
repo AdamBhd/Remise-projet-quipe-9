@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RestoreIgnoreFailedSources>true</RestoreIgnoreFailedSources>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <None Include="../player-context-fixtures.json" Link="protocol-fixtures.json" CopyToOutputDirectory="PreserveNewest" />
+    <Compile Include="../../../Assets/Scripts/Voice/PipecatProtocol.cs" Link="PipecatProtocol.cs" />
+    <Compile Include="../../../Assets/Scripts/Voice/PipecatLanguageSync.cs" Link="PipecatLanguageSync.cs" />
+    <Compile Include="../../../Assets/Scripts/Voice/PipecatPlayerContextSync.cs" Link="PipecatPlayerContextSync.cs" />
+    <Compile Include="../../../Assets/Scripts/Voice/PipecatVoiceLanguageRequests.cs" Link="PipecatVoiceLanguageRequests.cs" />
+    <Compile Include="../../../Assets/Scripts/Voice/PipecatPlayerContextResolver.cs" Link="PipecatPlayerContextResolver.cs" />
+    <NewtonsoftAssembly Include="../../../Library/PackageCache/com.unity.nuget.newtonsoft-json*/Runtime/Newtonsoft.Json.dll" />
+    <Reference Include="Newtonsoft.Json"><HintPath>@(NewtonsoftAssembly)</HintPath></Reference>
+  </ItemGroup>
+</Project>

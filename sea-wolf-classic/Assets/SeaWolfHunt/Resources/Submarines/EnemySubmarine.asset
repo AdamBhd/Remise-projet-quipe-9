@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 45b7fac01dfcfb343ae22b06128769d9, type: 3}
+  m_Name: EnemySubmarine
+  m_EditorClassIdentifier: Assembly-CSharp::SubmarineSettings
+  displayName: KSS-III
+  prefab: {fileID: 919132149155446097, guid: 61ebaa1bf7c28ac418716e44d0f67c8e, type: 3}
+  hullMaterial: {fileID: 2100000, guid: 4c1f7d2a9b3e48a6a1d05e8f2c6b7a31, type: 2}
+  missileMaterial: {fileID: 2100000, guid: 7d2e9a4c1b8f46e3b5a0c3d9e1f2a684, type: 2}
+  idleClip: {fileID: 295269929323741648, guid: 61ebaa1bf7c28ac418716e44d0f67c8e, type: 3}
+  length: 8
+  modelRotationOffset: {x: 0, y: 180, z: 0}
+  speedRange: {x: 2, y: 3.5}
+  orbitRadiusRange: {x: 14, y: 22}
+  heightRange: {x: -4, y: 2}
+  radiusWander: 3
+  moveDurationRange: {x: 3, y: 5}
+  aimDuration: 1.5
+  recoverDuration: 0.8
+  missileNodeName: Missle
+  missileLength: 1.2
+  missileSpeed: 6
+  missileHoming: 15
+  submarineExplosionPrefab: {fileID: 100002, guid: 6ecf76dc4f268d340b2666896a954bcc, type: 3}
+  submarineExplosionScale: 0.45
+  missileExplosionPrefab: {fileID: 100002, guid: 6890a03af913b874092fbb1e8337747d, type: 3}
+  missileExplosionScale: 0.15
+  missileBubbleAsset: {fileID: 8128668236925612103, guid: b6b00a0151fc89d46bd4d398b48bc78b, type: 3}
+  missileBubbleTrail:
+    trailLength: 1.2
+    tailOffset: 0.02
+    roll: 0
+    framesPerSecond: 30
+    loopStartFrame: 20
+    loopEndFrame: 114
+    playDissipationOnDestroy: 1
+    materialOverride: {fileID: 0}
+  spawnWeight: 1
+  maxAlive: 6

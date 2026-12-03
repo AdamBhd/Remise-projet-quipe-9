@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 3eae964361c2421782bcb41f8b55589c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - sweepClip: {fileID: 8300000, guid: 7d4c0f24d7afe554291b5db45b965e4b, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

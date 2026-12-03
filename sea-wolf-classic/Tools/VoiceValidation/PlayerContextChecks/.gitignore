@@ -1,0 +1,4 @@
+# Intentional standalone validation project; Unity's root ignores generated csproj files.
+!PlayerContextChecks.csproj
+bin/
+obj/

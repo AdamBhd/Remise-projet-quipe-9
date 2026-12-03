@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70b642dd525472a47a1e228fa850f062, type: 3}
+  m_Name: SeaWolfHunt
+  m_EditorClassIdentifier: Assembly-CSharp::GameEntry
+  gameTitle: Sea Wolf Hunt
+  gameId: sea_wolf_hunt
+  sceneName: SeaWolf_Hunt
+  description: "Chassez des poissons au harpon et repoussez les sous-marins ennemis. Votre sonar vous guide dans un univers \xE0 360\xB0. Les poissons rares rapportent plus de points."
+  gameThumbnail: {fileID: 7582652723103682864, guid: dd37b7eb47cc3fb439c50c1b16351cad, type: 3}
+  controls:
+  - input: MANETTE DROITE
+    action: Viser au harpon
+  - input: "G\xC2CHETTE DROITE"
+    action: Tirer au harpon
+  - input: MANETTE GAUCHE
+    action: Viser les torpilles
+  - input: "G\xC2CHETTE GAUCHE"
+    action: Tirer une torpille
+  highScoreKey: SeaWolf.Hunt.HighScore
+  screenFilter: {r: 1, g: 1, b: 1, a: 1}
+  immersive: 1

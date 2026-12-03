@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2d24823d40844678c61725598f8b12c, type: 3}
+  m_Name: PrismRoyal
+  m_EditorClassIdentifier: Assembly-CSharp::FishSpecies
+  displayName: PrismRoyal
+  prefab: {fileID: 4128886006851556451, guid: 14ccb16479394f098e1bbb390d96e60e, type: 3}
+  materialOverride: {fileID: 0}
+  swimClip: {fileID: 0}
+  length: 1.2
+  modelRotationOffset: {x: -90, y: 0, z: 0}
+  proceduralSwim: 1
+  headToTail: {x: 0, y: 1, z: 0}
+  tailSwing: 0.12
+  finFlap: 0.45
+  beatFrequency: 1.8
+  speedRange: {x: 2, y: 3.5}
+  orbitRadiusRange: {x: 6, y: 10}
+  heightRange: {x: -3, y: 1.5}
+  radiusWander: 2
+  heightWander: 0.8
+  animationSpeed: 1
+  evadeDuration: 1.8
+  rarity: 1
+  points: 500
+  spawnWeight: 10
+  maxAlive: 1
